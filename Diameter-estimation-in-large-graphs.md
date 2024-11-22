@@ -1,17 +1,8 @@
 # The proposed algorithm
 
-Let $G = (V, E)$ be a directed, *acyclic* graph where $V$ and $E$ are the sets of vertices and edges, respectively.
-Let $G^{T} = (V, E^{T})$ be the *transposed* of $G$, where
-
-$$ E^{T} = \lbrace (v, u): (u, v)\in E \rbrace$$
-
-Define also $n = |V|$ and $R = |\lbrace (u, v) : u, v\in V \rbrace|$ such that there exists a path from $u$ to $v$ in the graph $G$. Let $S_k = (v_1, ..., v_k)$ be a sample of $k$ vertices uniformly choosen from $V$. For each $v_i \in S_k$ choose at random $u_i \in N_{E^{T}}(v_i)$, where $N_{E^{T}}: V \rightarrow 2^{V}$ denotes the neighborhood of a vertex in the transposed graph. The collection composed of each $u_i$, for all $i \in\lbrace 1,...,k\rbrace$, is our sample $U_k$ of vertices. To estimate the diameter, for each $u \in U_k$ compute $B_u = BFS(u, G)$ where $B_u=\lbrace (v, d) \in V \times \mathbb{N} \rbrace$ is a set of distances; then accumulate 
-
-$$
-\sum_{(v, d)\in B_u}{d}
-$$
-
-and $|B_u|$ in two variables $D$ and $C$, respectively initialized both to $0$. The ratio $\frac{D}{C}$ is the desired estimation of the diameter.
+<p align="center">
+<img src="https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/images/PNRRCN4FruitTestCase-testExportCompiledMethods-pdf.svg">
+</p>
 
 ## A sketch in Smalltalk
 
