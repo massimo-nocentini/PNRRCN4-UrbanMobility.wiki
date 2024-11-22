@@ -24,6 +24,8 @@ we attach a meaning according to the table:
 |$D$|the *true* graph diameter|
 |$d$|the estimated graph diameter|
 
+and each section corresponds to the probability $p$ of edge creation among two nodes.
+
 ## $p = 0.5$
 
 
