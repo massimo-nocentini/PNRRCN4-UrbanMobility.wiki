@@ -3,7 +3,7 @@
 Let $G = (V, E)$ be a directed, *acyclic* graph where $V$ and $E$ are the sets of vertices and edges, respectively.
 Let 
 
-$$G^{T} = (V, \lbrace (v, u): (v, u)\in E \rbrace$$
+$$G^{T} = (V, \lbrace (v, u): (u, v)\in E \rbrace$$
 
 be the *transposed* of $G$.
 
