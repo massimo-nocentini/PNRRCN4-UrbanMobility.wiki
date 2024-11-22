@@ -13,7 +13,7 @@ $$
 \sum_{(v, d)\in B_u}{d}
 $$
 
-and $|B_u|$ in two variables $D$ and $C$, respectively initialized both to $0$.
+and $|B_u|$ in two variables $D$ and $C$, respectively initialized both to $0$. The ratio $\frac{D}{C}$ is the desired estimation of the diameter.
 
 ## A sketch in Smalltalk
 
