@@ -5,7 +5,7 @@ Let $G^{T} = (V, E^{T})$ be the *transposed* of $G$, where
 
 $$ E^{T} = \lbrace (v, u): (u, v)\in E \rbrace$$
 
-Define also $n = |V|$ and $R = |\lbrace (u, v) : u, v\in V \rbrace|$ such that there exists a path from $u$ to $v$ in the graph $G$. Let $S_k = (v_1, ..., v_k)$ be a sample of $k$ vertices uniformly choosen from $V$. For each $v_i \in S_k$ choose at random $u_i \in N_{E^{T}}(v_i)$, where $N_{E^{T}}: V \times 2^{V}$ 
+Define also $n = |V|$ and $R = |\lbrace (u, v) : u, v\in V \rbrace|$ such that there exists a path from $u$ to $v$ in the graph $G$. Let $S_k = (v_1, ..., v_k)$ be a sample of $k$ vertices uniformly choosen from $V$. For each $v_i \in S_k$ choose at random $u_i \in N_{E^{T}}(v_i)$, where $N_{E^{T}}: V \rarrow 2^{V}$ denotes the neighborhood of a vertex in the transposed graph.  
 
 ## A sketch in Smalltalk
 
