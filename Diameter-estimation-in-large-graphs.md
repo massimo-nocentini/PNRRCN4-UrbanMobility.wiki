@@ -1,11 +1,11 @@
 # The proposed algorithm
 
 Let $G = (V, E)$ be a directed, *acyclic* graph where $V$ and $E$ are the sets of vertices and edges, respectively.
-Let 
+Let $G^{T} = (V, E^{T})$ be the *transposed* of $G$, where
 
-$$G^{T} = (V, E^{T}) \quad E^{T} = \lbrace (v, u): (u, v)\in E \rbrace$$
+$$ E^{T} = \lbrace (v, u): (u, v)\in E \rbrace$$
 
-be the *transposed* of $G$. Define also $n = |V|$ and $R = |\lbrace (u, v) : u, v\in V \rbrace|$ such that there exists a path from $u$ to $v$ in the graph $G$. Let $s = (v_1, ..., v_k)$ be a sample of $k$ vertices uniformly choosen from $V$
+Define also $n = |V|$ and $R = |\lbrace (u, v) : u, v\in V \rbrace|$ such that there exists a path from $u$ to $v$ in the graph $G$. Let $s = (v_1, ..., v_k)$ be a sample of $k$ vertices uniformly choosen from $V$
 
 ## A sketch in Smalltalk
 
