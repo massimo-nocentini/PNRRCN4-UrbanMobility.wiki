@@ -87,7 +87,6 @@ On one hand, the Python [script](https://github.com/massimo-nocentini/PNRRCN4-Ur
 ../data/erdos-renyi/1k-0.618p.txt	1000	10023	0.1	691	1	0.0	6	3.1955745296671
 ../data/erdos-renyi/1k-0.618p.txt	1000	10023	0.1	691	10	1.0	6	3.2035492040521
 ../data/erdos-renyi/1k-0.618p.txt	1000	10023	0.1	691	30	1.0	6	3.2046929570671
-
 ```
 
 # SNAP
