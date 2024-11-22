@@ -4,13 +4,13 @@ For the sake of testing, we set up a benchmark of experiments on directed graph 
 
 On one hand, the [Python script](https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/lua/random-graph.py) calls that function and prints on the standard out each edge, line by line. On the other hand, the [Lua script](https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/lua/diameter.lua) actually consumes the edges and compute the approximation of the diameter according to the proposed algorithm.
 
-The next sections report outputs of the [Lua benchmark script](https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/lua/bench.lua). Given a line with the structure
+The next sections report outputs of the [Lua benchmark script](https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/lua/bench.lua). To the line with the structure
 
 $$
 f\quad v\quad e\quad \epsilon\quad k\quad n\quad s\quad D\quad d
 $$
 
-has the meaning according to the table:
+we attach a meaning according to the table:
 
 |field|meaning|
 |---|---|
