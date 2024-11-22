@@ -15,6 +15,14 @@ has the meaning according to the table:
 |field|meaning|
 |---|---|
 |$f$|the filename containing the sequence of edges|
+|$v$|the number of vertices in the graph|
+|$e$|the number of edges in the graph|
+|$\epsilon$|the absolute error we accept to admit|
+|$k$|the size of the vertices sample|
+|$n$|the number of repetition to do for the diameter estimation|
+|$s$|the computation elapsed time in seconds|
+|$D$|the *true* graph diameter|
+|$d$|the estimated graph diameter|
 
 ## $p = 0.5$
 
