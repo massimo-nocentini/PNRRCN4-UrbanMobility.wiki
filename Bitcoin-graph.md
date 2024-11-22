@@ -7,15 +7,15 @@ $$G^{T} = (V, \lbrace (v, u): (u, v)\in E \rbrace)$$
 
 be the *transposed* of $G$.
 
+## A sketch in Smalltalk
+
 <p align="center">
 <img src="https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/images/PNRRCN4FruitTestCase-testExportCompiledMethods-sampling.svg">
 </p>
 
-
 <p align="center">
 <img src="https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/images/PNRRCN4FruitTestCase-testExportCompiledMethods-bfs.svg">
 </p>
-
 
 <p align="center">
 <img src="https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/images/PNRRCN4FruitTestCase-testExportCompiledMethods-diameter.svg">
