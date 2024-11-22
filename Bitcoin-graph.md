@@ -36,7 +36,7 @@ Generation of directed graph with networkx's [erdos_renyi_graph](https://network
 ../data/erdos-renyi/500-0.618p.txt	500	154221	0.1	500	30	1.0	2	1.3823381333333
 ```
 
-## $p = 0.5$
+## $p = 0.01$
 
 
 ```
