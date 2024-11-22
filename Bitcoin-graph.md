@@ -10,8 +10,11 @@ $$
 f\quad v\quad e\quad \epsilon\quad k\quad n\quad s\quad D\quad d
 $$
 
+has the meaning according to the table:
 
- according to the following format:
+|field|meaning|
+|---|---|
+|f|the filename containing the sequence of edges|
 
 ## $p = 0.5$
 
