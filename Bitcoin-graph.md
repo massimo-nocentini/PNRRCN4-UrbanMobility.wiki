@@ -7,7 +7,7 @@ On one hand, the [Python script](https://github.com/massimo-nocentini/PNRRCN4-Ur
 The next sections report outputs of the [Lua benchmark script](https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/lua/bench.lua). Given a line with the structure
 
 $$
-f v e \epsilon k n s D d
+f\quad v\quad e\quad \epsilon\quad k\quad n\quad s\quad D\quad d
 $$
 
 
