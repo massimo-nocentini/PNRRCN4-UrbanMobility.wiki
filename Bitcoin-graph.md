@@ -14,7 +14,7 @@ has the meaning according to the table:
 
 |field|meaning|
 |---|---|
-|f|the filename containing the sequence of edges|
+|$f$|the filename containing the sequence of edges|
 
 ## $p = 0.5$
 
