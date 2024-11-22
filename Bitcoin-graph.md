@@ -1,8 +1,10 @@
 # Random graphs generation
 
-## $p = 0.5$
 
 Generation of directed graph with networkx's [erdos_renyi_graph](https://networkx.org/documentation/stable/reference/generated/networkx.generators.random_graphs.erdos_renyi_graph.html#networkx.generators.random_graphs.erdos_renyi_graph) function.
+
+## $p = 0.5$
+
 
 ```
 ../data/erdos-renyi/100-0.618p.txt	100	6133	0.8	8	1	1.0	2	1.40125
@@ -33,6 +35,9 @@ Generation of directed graph with networkx's [erdos_renyi_graph](https://network
 ../data/erdos-renyi/500-0.618p.txt	500	154221	0.1	500	10	0.0	2	1.3824052
 ../data/erdos-renyi/500-0.618p.txt	500	154221	0.1	500	30	1.0	2	1.3823381333333
 ```
+
+## $p = 0.5$
+
 
 ```
 ../data/erdos-renyi/100-0.618p.txt	90	91	0.8	8	1	0.0	11	4.1142857142857
