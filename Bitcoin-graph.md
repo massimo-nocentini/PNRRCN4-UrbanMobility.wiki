@@ -7,6 +7,10 @@ $$G^{T} = (V, \lbrace (v, u): (u, v)\in E \rbrace)$$
 
 be the *transposed* of $G$.
 
+<p align="center">
+<img src="https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/images/PNRRCN4FruitTestCase-testExportCompiledMethods-sampling.svg">
+</p>
+
 # Random graphs generation
 
 For the sake of testing, we set up a benchmark of experiments on directed graph randomly generated with networkx's [erdos_renyi_graph](https://networkx.org/documentation/stable/reference/generated/networkx.generators.random_graphs.erdos_renyi_graph.html#networkx.generators.random_graphs.erdos_renyi_graph) function.
