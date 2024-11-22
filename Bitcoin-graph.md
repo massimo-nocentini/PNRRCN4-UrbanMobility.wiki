@@ -1,3 +1,7 @@
+# The proposed algorithm
+
+Let $G = (V, E)$ be a directed, *acyclic* graph where $V$ and $E$ are the sets of vertices and edges, respectively.
+
 # Random graphs generation
 
 For the sake of testing, we set up a benchmark of experiments on directed graph randomly generated with networkx's [erdos_renyi_graph](https://networkx.org/documentation/stable/reference/generated/networkx.generators.random_graphs.erdos_renyi_graph.html#networkx.generators.random_graphs.erdos_renyi_graph) function.
