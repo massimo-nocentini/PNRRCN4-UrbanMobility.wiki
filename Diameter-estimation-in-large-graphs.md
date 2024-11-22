@@ -5,7 +5,7 @@ Let
 
 $$G^{T} = (V, \lbrace (v, u): (u, v)\in E \rbrace)$$
 
-be the *transposed* of $G$.
+be the *transposed* of $G$. Define also $n = |V|$ and $R = |\lbrace (u, v) : u, v\in V \rbrace|$ such that there exists a path from $u$ to $v$ in the graph $G$.
 
 ## A sketch in Smalltalk
 
