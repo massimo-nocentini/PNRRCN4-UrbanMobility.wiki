@@ -17,21 +17,26 @@ that depends on
 <p align="center">
 <img src="https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/images/PNRRCN4FruitTestCase-testExportCompiledMethods-bfs-back.svg">
 </p>
-
+which is an abstraction over the core BFS implementation:
 
 <p align="center">
 <img src="https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/images/PNRRCN4FruitTestCase-testExportCompiledMethods-bfs-gen.svg">
 </p>
 
+
+On the other hand, the diameter can be approximated using the method
+
 <p align="center">
 <img src="https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/images/PNRRCN4FruitTestCase-testExportCompiledMethods-diameter.svg">
 </p>
 
-which is an abstraction over the core BFS implementation:
+that depends on
 
 <p align="center">
 <img src="https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/images/PNRRCN4FruitTestCase-testExportCompiledMethods-bfs.svg">
 </p>
+
+in parallel to its companion backward method.
 
 # Random graphs generation
 
