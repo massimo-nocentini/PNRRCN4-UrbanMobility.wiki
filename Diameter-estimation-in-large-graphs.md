@@ -6,14 +6,19 @@
 
 ## A sketch in Smalltalk
 
+The sampling of vertices can be computed by the compiled method
+
 <p align="center">
 <img src="https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/images/PNRRCN4FruitTestCase-testExportCompiledMethods-sampling.svg">
 </p>
+
+that depends on
 
 <p align="center">
 <img src="https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/images/PNRRCN4FruitTestCase-testExportCompiledMethods-bfs.svg">
 </p>
 
+which is an abstraction over the core BFS implementation:
 
 <p align="center">
 <img src="https://github.com/massimo-nocentini/PNRRCN4-UrbanMobility/blob/master/images/PNRRCN4FruitTestCase-testExportCompiledMethods-bfs-back.svg">
