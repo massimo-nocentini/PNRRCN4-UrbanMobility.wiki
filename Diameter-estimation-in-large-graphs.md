@@ -66,37 +66,37 @@ we attach a meaning according to the table:
 
 and each section corresponds to the probability $p$ of edge creation among two nodes.
 
-## $p = 0.5$
+## $p = 0.1$
 
 
 ```
-../data/erdos-renyi/100-0.618p.txt	100	6133	0.8	8	1	1.0	2	1.40125
-../data/erdos-renyi/100-0.618p.txt	100	6133	0.8	8	10	0.0	2	1.380375
-../data/erdos-renyi/100-0.618p.txt	100	6133	0.8	8	30	0.0	2	1.3853333333333
-../data/erdos-renyi/100-0.618p.txt	100	6133	0.2	100	1	0.0	2	1.3957
-../data/erdos-renyi/100-0.618p.txt	100	6133	0.2	100	10	0.0	2	1.38121
-../data/erdos-renyi/100-0.618p.txt	100	6133	0.2	100	30	0.0	2	1.3817966666667
-../data/erdos-renyi/100-0.618p.txt	100	6133	0.1	100	1	0.0	2	1.3818
-../data/erdos-renyi/100-0.618p.txt	100	6133	0.1	100	10	0.0	2	1.38503
-../data/erdos-renyi/100-0.618p.txt	100	6133	0.1	100	30	0.0	2	1.38315
-../data/erdos-renyi/200-0.618p.txt	200	24594	0.8	9	1	21.0	2	1.3983333333333
-../data/erdos-renyi/200-0.618p.txt	200	24594	0.8	9	10	0.0	2	1.3889444444444
-../data/erdos-renyi/200-0.618p.txt	200	24594	0.8	9	30	0.0	2	1.3869074074074
-../data/erdos-renyi/200-0.618p.txt	200	24594	0.2	133	1	0.0	2	1.3818796992481
-../data/erdos-renyi/200-0.618p.txt	200	24594	0.2	133	10	0.0	2	1.3830112781955
-../data/erdos-renyi/200-0.618p.txt	200	24594	0.2	133	30	0.0	2	1.3835275689223
-../data/erdos-renyi/200-0.618p.txt	200	24594	0.1	200	1	0.0	2	1.387625
-../data/erdos-renyi/200-0.618p.txt	200	24594	0.1	200	10	0.0	2	1.38416
-../data/erdos-renyi/200-0.618p.txt	200	24594	0.1	200	30	0.0	2	1.3837766666667
-../data/erdos-renyi/500-0.618p.txt	500	154221	0.8	10	1	1042.0	2	1.378
-../data/erdos-renyi/500-0.618p.txt	500	154221	0.8	10	10	0.0	2	1.386
-../data/erdos-renyi/500-0.618p.txt	500	154221	0.8	10	30	0.0	2	1.3829
-../data/erdos-renyi/500-0.618p.txt	500	154221	0.2	156	1	0.0	2	1.3823205128205
-../data/erdos-renyi/500-0.618p.txt	500	154221	0.2	156	10	0.0	2	1.3825166666667
-../data/erdos-renyi/500-0.618p.txt	500	154221	0.2	156	30	0.0	2	1.3827170940171
-../data/erdos-renyi/500-0.618p.txt	500	154221	0.1	500	1	0.0	2	1.382924
-../data/erdos-renyi/500-0.618p.txt	500	154221	0.1	500	10	0.0	2	1.3824052
-../data/erdos-renyi/500-0.618p.txt	500	154221	0.1	500	30	1.0	2	1.3823381333333
+../data/erdos-renyi/100-0.1p.txt        100     1011    0.8     8       1       0.0     4       2.45125
+../data/erdos-renyi/100-0.1p.txt        100     1011    0.8     8       10      0.0     4       2.344125
+../data/erdos-renyi/100-0.1p.txt        100     1011    0.8     8       30      0.0     4       2.3160833333333
+../data/erdos-renyi/100-0.1p.txt        100     1011    0.2     100     1       0.0     4       2.3174
+../data/erdos-renyi/100-0.1p.txt        100     1011    0.2     100     10      0.0     4       2.3174
+../data/erdos-renyi/100-0.1p.txt        100     1011    0.2     100     30      0.0     4       2.3174
+../data/erdos-renyi/100-0.1p.txt        100     1011    0.1     100     1       0.0     4       2.3174
+../data/erdos-renyi/100-0.1p.txt        100     1011    0.1     100     10      0.0     4       2.3174
+../data/erdos-renyi/100-0.1p.txt        100     1011    0.1     100     30      0.0     4       2.3174
+../data/erdos-renyi/200-0.1p.txt        200     3960    0.8     9       1       1.0     3       2.05
+../data/erdos-renyi/200-0.1p.txt        200     3960    0.8     9       10      5.0     3       2.0522222222222
+../data/erdos-renyi/200-0.1p.txt        200     3960    0.8     9       30      6.0     3       2.0565740740741
+../data/erdos-renyi/200-0.1p.txt        200     3960    0.2     133     1       1.0     3       2.0633834586466
+../data/erdos-renyi/200-0.1p.txt        200     3960    0.2     133     10      1.0     3       2.0544210526316
+../data/erdos-renyi/200-0.1p.txt        200     3960    0.2     133     30      0.0     3       2.0538596491228
+../data/erdos-renyi/200-0.1p.txt        200     3960    0.1     200     1       0.0     3       2.05355
+../data/erdos-renyi/200-0.1p.txt        200     3960    0.1     200     10      0.0     3       2.05355
+../data/erdos-renyi/200-0.1p.txt        200     3960    0.1     200     30      0.0     3       2.05355
+../data/erdos-renyi/500-0.1p.txt        500     24794   0.8     10      1       46.0    3       1.9144
+../data/erdos-renyi/500-0.1p.txt        500     24794   0.8     10      10      230.0   3       1.92128
+../data/erdos-renyi/500-0.1p.txt        500     24794   0.8     10      30      456.0   3       1.9221333333333
+../data/erdos-renyi/500-0.1p.txt        500     24794   0.2     156     1       197.0   3       1.9220769230769
+../data/erdos-renyi/500-0.1p.txt        500     24794   0.2     156     10      377.0   3       1.9236525641026
+../data/erdos-renyi/500-0.1p.txt        500     24794   0.2     156     30      5.0     3       1.9225858974359
+../data/erdos-renyi/500-0.1p.txt        500     24794   0.1     500     1       0.0     3       1.922652
+../data/erdos-renyi/500-0.1p.txt        500     24794   0.1     500     10      0.0     3       1.922652
+../data/erdos-renyi/500-0.1p.txt        500     24794   0.1     500     30      1.0     3       1.922652
 ```
 
 ## $p = 0.01$
