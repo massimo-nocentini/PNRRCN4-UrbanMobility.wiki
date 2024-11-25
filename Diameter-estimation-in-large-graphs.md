@@ -189,4 +189,13 @@ and each section corresponds to the probability $p$ of edge creation among two n
 ../data/erdos-renyi/800-0.001p.txt      639     653     0.1     639     1       0.0     13      4.9125409165303
 ../data/erdos-renyi/800-0.001p.txt      639     653     0.1     639     10      0.0     13      4.9125409165303
 ../data/erdos-renyi/800-0.001p.txt      639     653     0.1     639     30      0.0     13      4.9125409165303
+../data/erdos-renyi/1k-0.001p.txt       842     950     0.8     11      1       0.0     13      5.0
+../data/erdos-renyi/1k-0.001p.txt       842     950     0.8     11      10      0.0     13      4.6569332340045
+../data/erdos-renyi/1k-0.001p.txt       842     950     0.8     11      30      0.0     13      4.8670567210879
+../data/erdos-renyi/1k-0.001p.txt       842     950     0.2     169     1       0.0     13      4.6744186046512
+../data/erdos-renyi/1k-0.001p.txt       842     950     0.2     169     10      0.0     13      4.8222268430704
+../data/erdos-renyi/1k-0.001p.txt       842     950     0.2     169     30      0.0     13      4.7803271313
+../data/erdos-renyi/1k-0.001p.txt       842     950     0.1     674     1       0.0     13      4.789465244929
+../data/erdos-renyi/1k-0.001p.txt       842     950     0.1     674     10      0.0     13      4.8014512965395
+../data/erdos-renyi/1k-0.001p.txt       842     950     0.1     674     30      0.0     13      4.7968120964175
 ```
