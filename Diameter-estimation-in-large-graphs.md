@@ -39,18 +39,20 @@ that depends on
 in parallel to its companion backward method.
 
 
-|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|1|7|1|6.285714285714286|0:00:00:00.001|4.062992125984252|0:00:00:00.004|13|0:00:00:00.004|3.7064781599493566|0:00:00:00.002|
-|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|1|7|10|6.271428571428571|0:00:00:00.001|4.171545252799352|0:00:00:00.002|13|0:00:00:00.002|3.7064781599493566|0:00:00:00.002|
-|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|1|7|30|6.928571428571428|0:00:00:00.005|3.873376330664084|0:00:00:00.003|13|0:00:00:00.003|3.7064781599493566|0:00:00:00.002|
-|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.8|11|1|7.454545454545454|0:00:00:00|3.2395833333333335|0:00:00:00|13|0:00:00:00.003|3.7064781599493566|0:00:00:00.002|
-|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.8|11|10|6.827272727272728|0:00:00:00.001|4.013184732864673|0:00:00:00.002|13|0:00:00:00.002|3.7064781599493566|0:00:00:00.002|
-|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.8|11|30|6.636363636363635|0:00:00:00.006|4.1109742739901005|0:00:00:00.005|13|0:00:00:00.002|3.7064781599493566|0:00:00:00.002|
-|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.2|169|1|6.372781065088757|0:00:00:00.002|4.134865568083261|0:00:00:00.001|13|0:00:00:00.003|3.7064781599493566|0:00:00:00.002|
-|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.2|169|10|6.88579881656805|0:00:00:00.027|4.32349461869627|0:00:00:00.024|13|0:00:00:00.002|3.7064781599493566|0:00:00:00.003|
-|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.2|169|30|6.636489151873767|0:00:00:00.077|4.264783004026823|0:00:00:00.07|13|0:00:00:00.003|3.7064781599493566|0:00:00:00.002|
-|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.1|674|1|6.6335311572700295|0:00:00:00.01|4.241749001471516|0:00:00:00.01|13|0:00:00:00.002|3.7064781599493566|0:00:00:00.002|
-|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.1|674|10|6.716913946587536|0:00:00:00.101|4.2752709267062645|0:00:00:00.092|13|0:00:00:00.002|3.7064781599493566|0:00:00:00.002|
-|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.1|674|30|6.697725024727991|0:00:00:00.309|4.27884662504726|0:00:00:00.277|13|0:00:00:00.002|3.7064781599493566|0:00:00:00.003|
+|filename|vertices|epsilon|sample size|repetitions|estim diameter|elapsed time|estim avg distance|elapsed time|true diameter|elapsed time|true avg distance|elapsed time|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|1|7|1|6.285714285714286|0:00:00:00|4.4772727272727275|0:00:00:00|13|0:00:00:00.004|3.7064781599493566|0:00:00:00.002|
+|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|1|7|10|6.271428571428571|0:00:00:00.001|4.061137237843513|0:00:00:00.001|13|0:00:00:00.003|3.7064781599493566|0:00:00:00.002|
+|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|1|7|30|6.928571428571428|0:00:00:00.005|3.9553709184784878|0:00:00:00.003|13|0:00:00:00.003|3.7064781599493566|0:00:00:00.002|
+|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.8|11|1|7.454545454545454|0:00:00:00|4.180952380952381|0:00:00:00|13|0:00:00:00.002|3.7064781599493566|0:00:00:00.003|
+|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.8|11|10|6.827272727272728|0:00:00:00.001|4.001847950383183|0:00:00:00.001|13|0:00:00:00.003|3.7064781599493566|0:00:00:00.002|
+|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.8|11|30|6.636363636363635|0:00:00:00.006|4.149070337369451|0:00:00:00.006|13|0:00:00:00.002|3.7064781599493566|0:00:00:00.002|
+|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.2|169|1|6.372781065088757|0:00:00:00.003|4.122775800711744|0:00:00:00.002|13|0:00:00:00.002|3.7064781599493566|0:00:00:00.003|
+|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.2|169|10|6.88579881656805|0:00:00:00.028|4.294466711702997|0:00:00:00.025|13|0:00:00:00.002|3.7064781599493566|0:00:00:00.003|
+|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.2|169|30|6.636489151873767|0:00:00:00.08|4.2662933545112915|0:00:00:00.075|13|0:00:00:00.002|3.7064781599493566|0:00:00:00.003|
+|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.1|674|1|6.6335311572700295|0:00:00:00.01|4.265105336327665|0:00:00:00.011|13|0:00:00:00.003|3.7064781599493566|0:00:00:00.002|
+|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.1|674|10|6.716913946587536|0:00:00:00.106|4.258931776246479|0:00:00:00.095|13|0:00:00:00.002|3.7064781599493566|0:00:00:00.002|
+|pharo-local/iceberg/massimo-nocentini/PNRRCN4-UrbanMobility/data/erdos-renyi/1k-0.001p.txt|842|0.1|674|30|6.697725024727991|0:00:00:00.312|4.267028999521485|0:00:00:00.289|13|0:00:00:00.002|3.7064781599493566|0:00:00:00.003|
 
 # Random graphs generation
 
