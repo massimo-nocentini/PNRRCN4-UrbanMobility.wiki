@@ -5,7 +5,10 @@ The [WebGraph](https://webgraph.di.unimi.it/) framework has been ported to [webg
 ```bash
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 ```
-in order to load, compile and creating the `webgraph` executable, it needs to type the command `cargo install webgraph`. 
+in order to load, compile and creating the `webgraph` executable, it needs to type the command 
+```bash
+cargo install webgraph
+``` 
 
 # Elias-Fano encodings
 
