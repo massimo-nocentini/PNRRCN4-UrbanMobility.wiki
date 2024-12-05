@@ -1,5 +1,11 @@
 
-The [WebGraph](https://webgraph.di.unimi.it/) framework has been ported to [webgraph-rs](https://github.com/vigna/webgraph-rs) and we take the opportunity to experiment with it. First of all we allow random access to successors by creating the Elias-Fano encoding of the graph with the command `webgraph build ef pg`:
+# WebGraph in Rust
+
+The [WebGraph](https://webgraph.di.unimi.it/) framework has been ported to [webgraph-rs](https://github.com/vigna/webgraph-rs) which is written in [Rust](https://www.rust-lang.org/) and we take the opportunity to experiment with it. In order to load, compile and creating the `webgraph` executable it needs to type the command `cargo install webgraph`. 
+
+# Elias-Fano encodings
+
+First of all we allow random access to successors by creating the Elias-Fano encoding of the graph with the command `webgraph build ef pg`:
 
 ```
              Type             Code  Improvement   Weight      Bytes             Bits
