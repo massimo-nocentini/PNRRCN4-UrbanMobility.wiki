@@ -74,5 +74,13 @@ real	3m49.632s
 user	3m37.414s
 sys	0m12.210s
 ```
-using a sample of size 1.
+using a sample of size 1. A bigger instance with a sample of size 10 yields:
+
+```
+|V| = 668261953, |E| = 2162523341, |S| = 10, reachable pairs 3986126127, average distance 90.78557376240293.
+
+real    50m59.700s
+user    48m50.738s
+sys     2m8.772s
+```
  
