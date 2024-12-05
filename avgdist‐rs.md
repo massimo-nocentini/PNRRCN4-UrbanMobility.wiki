@@ -83,4 +83,51 @@ real    50m59.700s
 user    48m50.738s
 sys     2m8.772s
 ```
- 
+
+A work in progress output:
+```|V| = 668261953, |E| = 2162523341, |S| = 2932.
+*** |s| = 1
+after 1, reachable pairs 524901267,average distance 106.6319164133395.
+*** |s| = 2
+after 1, reachable pairs 631911640,average distance 104.73082077582872.
+after 2, reachable pairs 1194764795,average distance 102.77049131415025.
+*** |s| = 3
+after 1, reachable pairs 615277367,average distance 104.45228678304366.
+after 2, reachable pairs 1159266821,average distance 104.1936943074126.
+after 3, reachable pairs 1760924128,average distance 102.89052710509513.
+*** |s| = 4
+after 1, reachable pairs 248413170,average distance 58.55676277147464.
+after 2, reachable pairs 559556393,average distance 60.05278262453879.
+after 3, reachable pairs 1154618631,average distance 82.6238376193325.
+after 4, reachable pairs 1743796826,average distance 90.28024111336465.
+*** |s| = 5
+after 1, reachable pairs 453864726,average distance 108.1130144535621.
+after 2, reachable pairs 978474950,average distance 105.23293686363662.
+after 3, reachable pairs 1403430066,average distance 99.35824871946274.
+after 4, reachable pairs 2001064661,average distance 99.803249231435.
+after 5, reachable pairs 2369282892,average distance 94.35856193275548.
+*** |s| = 6
+after 1, reachable pairs 581107609,average distance 101.81965923285648.
+after 2, reachable pairs 1161006801,average distance 101.22870640531244.
+after 3, reachable pairs 1739119224,average distance 101.71038394145197.
+after 4, reachable pairs 2345826577,average distance 101.77078918310848.
+after 5, reachable pairs 2874487367,average distance 101.94521091697669.
+after 6, reachable pairs 3389815576,average distance 102.47202226083581.
+*** |s| = 7
+after 1, reachable pairs 586782079,average distance 106.37568686892362.
+after 2, reachable pairs 748855256,average distance 94.65942726320398.
+after 3, reachable pairs 1033428355,average distance 86.76654735683152.
+after 4, reachable pairs 1621997683,average distance 92.90317240853913.
+after 5, reachable pairs 2207969274,average distance 95.80897213382146.
+after 6, reachable pairs 2412375181,average distance 92.7335081449754.
+after 7, reachable pairs 2994233161,average distance 94.40014692262638.
+*** |s| = 8
+after 1, reachable pairs 620460219,average distance 106.47303268124593.
+after 2, reachable pairs 1240760787,average distance 105.34274060596984.
+after 3, reachable pairs 1713165399,average distance 105.09612320625675.
+after 4, reachable pairs 2202313858,average distance 105.87555044345545.
+after 5, reachable pairs 2519752606,average distance 100.34557728640762.
+after 6, reachable pairs 2585624360,average distance 98.8357470518262.
+after 7, reachable pairs 2853235839,average distance 95.52148038226012.
+after 8, reachable pairs 3445765788,average distance 96.8582042587742.
+```
