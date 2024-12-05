@@ -49,3 +49,24 @@ New byte size:           2.120G
   Saved bytes:          83.522M
   Improvement:           3.790%
 ```
+
+# Average distance
+
+We version our implementation in [avgdist-rs](https://github.com/massimo-nocentini/avgdist-rs) repo, then load it with:
+```
+git clone git@github.com:massimo-nocentini/avgdist-rs.git
+cd avgdist-rs
+cargo build --release
+```
+then time the execution by `time target/release/avgdist-rs` yields:
+```
+Sample size 1
+..
+Reachable pairs 463590252, average distance 108.85275854549245.
+
+real	4m4.129s
+user	3m52.086s
+sys	0m12.040s
+```
+using a sample of size 1.
+ 
