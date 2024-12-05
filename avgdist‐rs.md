@@ -85,7 +85,8 @@ sys     2m8.772s
 ```
 
 A work in progress output:
-```|V| = 668261953, |E| = 2162523341, |S| = 2932.
+```
+|V| = 668261953, |E| = 2162523341, |S| = 2932.
 *** |s| = 1
 after 1, reachable pairs 524901267,average distance 106.6319164133395.
 *** |s| = 2
