@@ -1,7 +1,7 @@
 
 # WebGraph in Rust
 
-The [WebGraph](https://webgraph.di.unimi.it/) framework has been ported to [webgraph-rs](https://github.com/vigna/webgraph-rs) which is written in [Rust](https://www.rust-lang.org/) and we take the opportunity to experiment with it. In order to load, compile and creating the `webgraph` executable it needs to type the command `cargo install webgraph`. 
+The [WebGraph](https://webgraph.di.unimi.it/) framework has been ported to [webgraph-rs](https://github.com/vigna/webgraph-rs) which is written in [Rust](https://www.rust-lang.org/) and we take the opportunity to experiment with it. First install the system with `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`; in order to load, compile and creating the `webgraph` executable, it needs to type the command `cargo install webgraph`. 
 
 # Elias-Fano encodings
 
