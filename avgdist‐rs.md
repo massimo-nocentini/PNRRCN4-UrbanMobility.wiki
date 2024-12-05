@@ -1,5 +1,5 @@
 
-The [WebGraph](https://webgraph.di.unimi.it/) framework has been ported to [webgraph-rs](https://github.com/vigna/webgraph-rs) and we take the opportunity to experiment with it. First of all we allow random access to successors by creating the Elias-Fano encoding of the graph with the command `webgraph build ef pg`.
+The [WebGraph](https://webgraph.di.unimi.it/) framework has been ported to [webgraph-rs](https://github.com/vigna/webgraph-rs) and we take the opportunity to experiment with it. First of all we allow random access to successors by creating the Elias-Fano encoding of the graph with the command `webgraph build ef pg`:
 
 ```
              Type             Code  Improvement   Weight      Bytes             Bits
@@ -21,7 +21,7 @@ New byte size:           2.194G
   Saved bytes:         234.903M
   Improvement:           9.669%
 ```
-Having the ability to traverse the graph backward, using transposed edges namely, is very important for the implementation of our algorithm; therefore, we create the necessary representations via the command `TMPDIR=/data/bitcoin webgraph transform transpose pg pg-t`.
+Having the ability to traverse the graph backward, using transposed edges namely, is very important for the implementation of our algorithm; therefore, we create the necessary representations via the command `TMPDIR=/data/bitcoin webgraph transform transpose pg pg-t`. Consequently, we generate the Elias-Fano encoding for the transposed graph too via the command `webgraph build ef pg-t`:
 
 ```
              Type             Code  Improvement   Weight      Bytes             Bits
