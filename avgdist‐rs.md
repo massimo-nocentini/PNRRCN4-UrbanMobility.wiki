@@ -67,13 +67,12 @@ cargo build --release
 ```
 then time the execution by `time target/release/avgdist-rs` yields:
 ```
-Sample size 1
-..
-Reachable pairs 463590252, average distance 108.85275854549245.
+,.
+|V| = 668261953, |E| = 2162523341, |S| = 1, reachable pairs 527435415, average distance 106.10536190483151.
 
-real	4m4.129s
-user	3m52.086s
-sys	0m12.040s
+real	3m49.632s
+user	3m37.414s
+sys	0m12.210s
 ```
 using a sample of size 1.
  
